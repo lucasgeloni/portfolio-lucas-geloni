@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio pessoal e profissional de Lucas Geloni Gonçalves.">
+    <title>Lucas Geloni Gonçalves | Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menu principal do site -->
+    <header>
+        <nav class="navbar">
+            <a href="#inicio" class="logo">LG.</a>
+
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <button id="theme-toggle" aria-label="Alternar tema">☾</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Apresentação inicial -->
+        <section id="inicio" class="hero">
+            <p>OLÁ, SEJA BEM-VINDO AO MEU PORTFÓLIO</p>
+            <h1>Lucas <span>Geloni Gonçalves.</span></h1>
+            <h2>Profissional em desenvolvimento</h2>
+            <a href="#sobre" class="btn">Conheça meu perfil</a>
+        </section>
+
+        <!-- Informações pessoais e interesses -->
+        <section id="sobre" class="section">
+            <h2>Sobre mim</h2>
+
+            <p>
+                Meu nome é Lucas Geloni Gonçalves. Sou uma pessoa que valoriza o
+                aprendizado, a responsabilidade e o desenvolvimento
+                pessoal e profissional. Tenho experiência nas áreas
+                administrativa, contábil e comercial, e atualmente curso
+                Ciência de Dados pela UNINTER, buscando ampliar meus
+                conhecimentos e desenvolver novas habilidades.
+            </p>
+
+            <p>
+                Tenho interesse por tecnologia, análise de dados e
+                aprendizado contínuo. Acredito que a dedicação e a
+                disciplina são importantes para alcançar objetivos
+                e evoluir constantemente.
+            </p>
+
+            <h3>Hobbies e interesses</h3>
+
+            <p>
+                Nas horas livres, gosto de jogar videogames, acompanhar
+                futebol, praticar boxe e corrida, além de jogar poker.
+                São atividades que fazem parte dos meus interesses
+                pessoais e momentos de lazer.
+            </p>
+        </section>
+
+        <!-- Formação acadêmica e idiomas -->
+        <section id="formacao" class="section">
+            <h2>Formação acadêmica</h2>
+
+            <div class="info-card">
+                <h3>Ensino Médio</h3>
+                <p>Instituição: ETEC Alcídio de Souza Prado</p>
+                <p>Conclusão: 2020</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Técnico em Finanças</h3>
+                <p>Instituição: ETEC Alcídio de Souza Prado</p>
+                <p>Conclusão: 2023</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Ciência de Dados</h3>
+                <p>Instituição: Centro Universitário Internacional UNINTER</p>
+                <p>Início: Setembro de 2025</p>
+                <p>Duração prevista: 2 anos e 6 meses</p>
+                <p>Situação: Em andamento</p>
+            </div>
+
+            <div class="info-card">
+                <h3>Idiomas</h3>
+                <p>Inglês: Básico</p>
+                <p>Espanhol: Básico</p>
+            </div>
+        </section>
+
+
+<!-- Projetos desenvolvidos para o portfólio -->
+<section id="portfolio" class="section">
+    <h2>Meu portfólio</h2>
+
+    <p>
+        Nesta seção apresento projetos desenvolvidos durante
+        minha formação em Ciência de Dados e meus estudos
+ em programação e tecnologia.
+    </p>
+
+    <div class="info-card">
+        <h3>Projeto 1 — Análise de Dados de Vendas</h3>
+
+        <p>
+            Projeto de análise de uma base de dados simulada,
+            com cálculos de faturamento, comparação de produtos
+            e identificação dos resultados por período.
+        </p>
+
+        <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript e CSV.</p>
+
+        <a
+            href="projetos_portfolio_lucas/analise-vendas/index.html"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Visualizar projeto
+        </a>
+    </div>
+
+    <div class="info-card">
+        <h3>Projeto 2 — Visualização de Dados</h3>
+
+        <p>
+            Painel visual com gráficos para comparar o faturamento
+            mensal e o desempenho dos produtos utilizando
+            dados simulados.
+        </p>
+
+        <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript e SVG.</p>
+
+        <a
+            href="projetos_portfolio_lucas/visualizacao-vendas/index.html"
+            class="btn"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Visualizar projeto
+        </a>
+    </div>
+</section>
+
+
+        <!-- Formulário para contato -->
+        <section id="contato" class="section">
+            <h2>Entre em contato</h2>
+
+            <p>
+                Caso queira entrar em contato, tirar dúvidas ou conversar
+                sobre oportunidades profissionais, utilize o formulário abaixo.
+            </p>
+
+            <form id="contact-form">
+                <label for="name">Nome</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Digite seu nome"
+                    required
+                >
+
+                <label for="email">E-mail</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Digite seu e-mail"
+                    required
+                >
+
+                <label for="message">Mensagem</label>
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Escreva sua mensagem"
+                    required
+                ></textarea>
+
+                <button type="submit" class="btn">Enviar mensagem</button>
+
+                <p id="form-feedback"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Rodapé com identificação do autor -->
+    <footer>
+        <p>© 2026 Lucas Geloni Gonçalves. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
